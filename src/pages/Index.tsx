@@ -26,7 +26,7 @@ const services = [
     icon: Users,
     title: "Workshops & Training",
     description:
-      "Ship faster with AI. Claude Code and Cursor harness setup, MCP integration, and context engineering workshops.",
+      "Ship faster with AI. Claude Code and Grok Build harness setup, MCP integration, and context engineering workshops.",
     href: "/services#workshops",
   },
 ];

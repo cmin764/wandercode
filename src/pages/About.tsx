@@ -162,7 +162,7 @@ const About = () => {
               <Bot className="h-5 w-5 shrink-0 mt-1" />
               <div>
                 <p className="font-semibold text-foreground">Harness-only since summer 2025</p>
-                <p className="text-sm">Every change goes through Claude Code and Cursor. I built the agent harness that lets two engineers ship like a team, and teach it to others</p>
+                <p className="text-sm">Every change goes through Claude Code and Grok Build. I built the agent harness that lets two engineers ship like a team, and teach it to others</p>
               </div>
             </div>
 
@@ -313,7 +313,7 @@ const About = () => {
             <div className="p-6 border border-border rounded-lg bg-card">
               <h3 className="font-semibold mb-3">AI & Automation</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Agent harnesses (Claude Code, Cursor, MCP), multi-agent workflows, RAG pipelines, LLM APIs (OpenAI, Anthropic, Gemini), prompt engineering, Robot Framework, RPA, OCR, intelligent document processing
+                Agent harnesses (Claude Code, Grok Build, MCP), multi-agent workflows, RAG pipelines, LLM APIs (OpenAI, Anthropic, Gemini), prompt engineering, Robot Framework, RPA, OCR, intelligent document processing
               </p>
             </div>
 

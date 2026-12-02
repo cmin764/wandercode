@@ -86,7 +86,7 @@ const Development = () => {
             standups. Not a vendor on the outside, part of the team without the payroll. Each
             engagement targets the smallest unit of work that delivers real impact. No scope creep, no
             filler. Blueprint-first: research the problem, plan the architecture, then ship
-            production-grade code through a Claude Code and Cursor harness I set up in your repo:
+            production-grade code through a Claude Code harness in the Grok Build desktop app I set up in your repo:
             agent roles with hard limits, capped review loops, and humans who approve the plan and
             own every merge.
           </p>
