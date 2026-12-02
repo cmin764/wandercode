@@ -61,7 +61,7 @@ const services = [
       cadence: "Intro session + hands-on workshop + starter kit",
     },
     features: [
-      "Claude Code & Cursor mastery",
+      "Claude Code & Grok Build mastery",
       "MCP (Model Context Protocol) integration",
       "Context engineering & prompt optimization",
       "Blugen: blueprint-first AI development",

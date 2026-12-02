@@ -12,7 +12,7 @@ const code = (text: string) => (
 
 const module1Topics: ReactNode[] = [
   "The mindset shift: from typing code to directing agents, and why it sticks once the harness is in place.",
-  "The harness pairs with your IDE: Claude Code as the agent harness, Cursor as the editor. How they complement each other, when to use which. Skills, commands, and memory layers.",
+  "The harness pairs with your IDE: Claude Code as the agent harness, the Grok Build desktop app as the editor. How they complement each other, when to use which. Skills, commands, and memory layers.",
   "What a harness is and why it matters more than the model: role charters, enforced rules, a review loop, and a way to fold agent failures back into the ruleset. The same setup lets a two-engineer team ship like a bigger one.",
   "Model comparison: when to use which model for what task. Speed vs. quality tradeoffs.",
   <>Context engineering and prompt optimization: why context beats prompting. {code("CLAUDE.md")} as a living ruleset for your AI tools. Memory layers and lazy loading strategies.</>,
@@ -23,7 +23,7 @@ const module1Topics: ReactNode[] = [
 const proofPoints = [
   {
     label: "Harness-only since summer 2025",
-    detail: "No line written by hand. Every change runs through Claude Code and Cursor, because the guardrails, context and review loop beat typing.",
+    detail: "No line written by hand. Every change runs through Claude Code and Grok Build, because the guardrails, context and review loop beat typing.",
   },
   {
     label: "Built for a real team",
@@ -58,7 +58,7 @@ const deliverables = [
   "MCP environments configured and working with your systems",
   "Context engineering and prompt optimization skills",
   "A named owner and deputy on your side, with a playbook and a weekly loop (adoption check, harness triage, lessons turned into PRs), so the harness keeps improving after I leave",
-  "Claude Code and Cursor working together, not competing",
+  "Claude Code and Grok Build working together, not competing",
   "Blueprint-first development methodology in practice",
   "AI-assisted PR review workflow with teams of agents",
   "A harness your team owns: role charters, shared skills, a review loop, and fewer rules that bind harder instead of a pile of prose",
@@ -114,8 +114,8 @@ const Workshops = () => {
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
             AI tools are only as good as the harness around them. I move your team from
-            trial-and-error prompting to a structured workflow: Claude Code as the harness, Cursor
-            as the IDE, rules that compound. I teach what I run in production every day. Not theory. Hands-on, using your codebase and real backlog
+            trial-and-error prompting to a structured workflow: Claude Code as the harness, the Grok Build
+            desktop app as the editor, rules that compound. I teach what I run in production every day. Not theory. Hands-on, using your codebase and real backlog
             tickets. By the end, expect a few PRs ready to close.
           </p>
         </div>

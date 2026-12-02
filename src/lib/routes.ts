@@ -11,7 +11,7 @@ export const ROUTES = {
   "/services": { title: "Services", description: "AI consulting, development and workshops for B2B startups, delivered by one practitioner." },
   "/services/consulting": { title: "AI Consulting", description: "AI product strategy consulting for B2B teams: find where AI pays off and plan how to ship it." },
   "/services/development": { title: "AI Development", description: "Hands-on AI product development for B2B startups, from prototype to production." },
-  "/services/workshops": { title: "AI Workshops", description: "Hands-on workshops on building an agent harness with Claude Code and Cursor, taught from running one in production." },
+  "/services/workshops": { title: "AI Workshops", description: "Hands-on workshops on building an agent harness with Claude Code and Grok Build (formerly Cursor), taught from running one in production." },
   "/about": { title: "About", description: "About Cosmin Poieana, a fractional AI product strategist working with B2B startups." },
   "/contact": { title: "Contact", description: "Book a free 30-minute discovery call, or reach Wandercode by email." },
   "/privacy": { title: "Privacy Policy", description: "What data this site collects, which third parties are involved, and how it is handled." },
